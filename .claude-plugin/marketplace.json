@@ -1,0 +1,18 @@
+{
+    "name": "My Plugins Marketplace",
+    "owner": {
+        "name": "Aleksandr Kocherga",
+        "email": "kocherga0412@gmail.com"
+    },
+    "metadata": {
+        "description": "Инструменты для разработки"
+    },
+    "pluginRoot": "plugins",
+    "plugins": [
+        {
+            "name": "expense-planner-plugin",
+            "version": "1.0.0",
+            "source": "plugins/expense-planner-plugin"
+        }
+    ]
+}
